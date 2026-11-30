@@ -1,0 +1,6 @@
+interface:
+  display_name: "Cérebro de demandas"
+  short_description: "Demandas, revisão, continuidade e horas no Obsidian"
+  default_prompt: "Use $cerebro-demandas para retomar minha demanda e registrar o próximo passo."
+policy:
+  allow_implicit_invocation: true
