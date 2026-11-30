@@ -1,0 +1,1195 @@
+{
+  "snapshotDate": "2026-11-30",
+  "scope": "Agents, skills, cerebro engine/templates and Nexo source; no accounts, credentials, private vault, logs, sessions or ERP SDK.",
+  "engineeringLibrary": {
+    "repository": "https://github.com/Annayran/codex-repo.git",
+    "commit": "2f1684fa763d8822e1e591255ea9d07838a26025",
+    "branchAtCapture": "master"
+  },
+  "files": [
+    {
+      "path": "agent-runtime/agents/zaya_worker.toml",
+      "group": "agent_profiles",
+      "sha256": "0dddaab11c7a9edf1368f0d25f69573161e88501415a6f9e0ba26c23209e4052",
+      "source_sha256": "0dddaab11c7a9edf1368f0d25f69573161e88501415a6f9e0ba26c23209e4052",
+      "adjustments": []
+    },
+    {
+      "path": "agent-runtime/agents/zaya_reviewer.toml",
+      "group": "agent_profiles",
+      "sha256": "9d51cd9659c738af43d3fa6b245b7f9d3b29812dea106797aeb3e61efb9ec615",
+      "source_sha256": "9d51cd9659c738af43d3fa6b245b7f9d3b29812dea106797aeb3e61efb9ec615",
+      "adjustments": []
+    },
+    {
+      "path": "agent-runtime/AGENTS.md",
+      "group": "global_instructions",
+      "sha256": "71045e095390ad8732f0731b843146e3047ebd0d447f177a9d9ee8eb45743f71",
+      "source_sha256": "cef546cc9544393802299b1d568acf625d2ac6bb93cf70e956550c3c87ff995c",
+      "adjustments": [
+        "personal_home_portabilized"
+      ]
+    },
+    {
+      "path": "agent-runtime/skills/zaya-sankhya-development/SKILL.md",
+      "group": "skill",
+      "sha256": "fcbbaf6becddd2909a8164f09d563b423156d2780b6630a1b76d11da2b44e184",
+      "source_sha256": "fcbbaf6becddd2909a8164f09d563b423156d2780b6630a1b76d11da2b44e184",
+      "adjustments": []
+    },
+    {
+      "path": "agent-runtime/skills/zaya-sankhya-development/agents/openai.yaml",
+      "group": "skill",
+      "sha256": "f58f729f4d2241ddd43090c7177f4c2142597844679c3c5fdfedf453ec11f8ad",
+      "source_sha256": "f58f729f4d2241ddd43090c7177f4c2142597844679c3c5fdfedf453ec11f8ad",
+      "adjustments": []
+    },
+    {
+      "path": "agent-runtime/skills/zaya-sankhya-development/references/library-routing.md",
+      "group": "skill",
+      "sha256": "c11536a77c2f398297067cd860a83a42b94991800948160754ed7fc6ff9c2e13",
+      "source_sha256": "c11536a77c2f398297067cd860a83a42b94991800948160754ed7fc6ff9c2e13",
+      "adjustments": []
+    },
+    {
+      "path": "agent-runtime/skills/zaya-sankhya-development/scripts/Get-ZayaProjectProfile.ps1",
+      "group": "skill",
+      "sha256": "1599212ba0e8072d35bd25f8943384ddf35a5e915ca92d28e1cf9e0929a39e76",
+      "source_sha256": "1599212ba0e8072d35bd25f8943384ddf35a5e915ca92d28e1cf9e0929a39e76",
+      "adjustments": []
+    },
+    {
+      "path": "agent-runtime/skills/cerebro-demandas/SKILL.md",
+      "group": "skill",
+      "sha256": "2b38bdbbfe5ad2fbbe867de0b5e4771523243e0bdc13a65ab7f07747b42d77b1",
+      "source_sha256": "ab188873dc48fd1199f03cf1b6940db6a207e44b5bdbb0cedddbb873388337c5",
+      "adjustments": [
+        "personal_home_portabilized"
+      ]
+    },
+    {
+      "path": "agent-runtime/skills/cerebro-demandas/agents/openai.yaml",
+      "group": "skill",
+      "sha256": "25aa82976e91e0f76b441bb2e8c7403bda06cfcde76910e7a105915a5beb87e6",
+      "source_sha256": "25aa82976e91e0f76b441bb2e8c7403bda06cfcde76910e7a105915a5beb87e6",
+      "adjustments": []
+    },
+    {
+      "path": "agent-runtime/skills/cerebro-demandas/references/memoria.md",
+      "group": "skill",
+      "sha256": "4cb32832bfbd0611b503ede7dc7d3da7cb4e9eeb985e1ecaabe079e79695b974",
+      "source_sha256": "4cb32832bfbd0611b503ede7dc7d3da7cb4e9eeb985e1ecaabe079e79695b974",
+      "adjustments": []
+    },
+    {
+      "path": "agent-runtime/skills/cerebro-demandas/references/operacao.md",
+      "group": "skill",
+      "sha256": "744db711c198457d1110e17af2f44b675d257d1f1f08145caa4bb1f428aaefd6",
+      "source_sha256": "2a10b552b68b56babf8a1db36c0709e42324f038eac08d42f396685823ab636b",
+      "adjustments": [
+        "personal_home_portabilized"
+      ]
+    },
+    {
+      "path": "knowledge-template/00 - Central/Automacao/vendor/yaml/composer.py",
+      "group": "vendored_pyyaml",
+      "sha256": "fcaa37d16afa783594794a5ab94193dcb720f503c19ce3d59539c8311189f453",
+      "source_sha256": "fcaa37d16afa783594794a5ab94193dcb720f503c19ce3d59539c8311189f453",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/00 - Central/Automacao/vendor/yaml/constructor.py",
+      "group": "vendored_pyyaml",
+      "sha256": "90d8247da78b524c10618fd0e857f54f3d97570fe91b5c5513d024ef3faf88b0",
+      "source_sha256": "90d8247da78b524c10618fd0e857f54f3d97570fe91b5c5513d024ef3faf88b0",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/00 - Central/Automacao/vendor/yaml/cyaml.py",
+      "group": "vendored_pyyaml",
+      "sha256": "e99ac01bd7c062f7557b614aff0d21997a06ed962ca185306a91bc0a20bbd87d",
+      "source_sha256": "e99ac01bd7c062f7557b614aff0d21997a06ed962ca185306a91bc0a20bbd87d",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/00 - Central/Automacao/vendor/yaml/dumper.py",
+      "group": "vendored_pyyaml",
+      "sha256": "3cb72d66563064ba7b5e679477046ebf89d8399d940670c8532f3e94a7cb17ea",
+      "source_sha256": "3cb72d66563064ba7b5e679477046ebf89d8399d940670c8532f3e94a7cb17ea",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/00 - Central/Automacao/vendor/yaml/emitter.py",
+      "group": "vendored_pyyaml",
+      "sha256": "8e086d694ede170837d5b1b407b45979aff6f40762f422a65eafd08e04290a44",
+      "source_sha256": "8e086d694ede170837d5b1b407b45979aff6f40762f422a65eafd08e04290a44",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/00 - Central/Automacao/vendor/yaml/error.py",
+      "group": "vendored_pyyaml",
+      "sha256": "021f73fada072546c4f63f8cf18a7181244ce4280b09cc15cc980b2d1176171a",
+      "source_sha256": "021f73fada072546c4f63f8cf18a7181244ce4280b09cc15cc980b2d1176171a",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/00 - Central/Automacao/vendor/yaml/events.py",
+      "group": "vendored_pyyaml",
+      "sha256": "e74fd392c810884e2ea7e94aa3f57e9c1cbeb402319083d0c58e6a0e1282787c",
+      "source_sha256": "e74fd392c810884e2ea7e94aa3f57e9c1cbeb402319083d0c58e6a0e1282787c",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/00 - Central/Automacao/vendor/yaml/loader.py",
+      "group": "vendored_pyyaml",
+      "sha256": "5156becc8aa6905482218abf3e04869b835226db4763645fff3438fdbd5f1cdd",
+      "source_sha256": "5156becc8aa6905482218abf3e04869b835226db4763645fff3438fdbd5f1cdd",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/00 - Central/Automacao/vendor/yaml/nodes.py",
+      "group": "vendored_pyyaml",
+      "sha256": "80f28d8fca4a09d87677882bde021820d9cf39a3b11a12405226211919cf13ce",
+      "source_sha256": "80f28d8fca4a09d87677882bde021820d9cf39a3b11a12405226211919cf13ce",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/00 - Central/Automacao/vendor/yaml/parser.py",
+      "group": "vendored_pyyaml",
+      "sha256": "8a55a9e6fbe0a07146cef3990c8b45a068c3e83e369e1959ad9ca30306b4a09a",
+      "source_sha256": "8a55a9e6fbe0a07146cef3990c8b45a068c3e83e369e1959ad9ca30306b4a09a",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/00 - Central/Automacao/vendor/yaml/reader.py",
+      "group": "vendored_pyyaml",
+      "sha256": "d1d9b38ab3a20c6e17a38d519ee412ecaf6b918df18c78956ac7c330d4ea08dc",
+      "source_sha256": "d1d9b38ab3a20c6e17a38d519ee412ecaf6b918df18c78956ac7c330d4ea08dc",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/00 - Central/Automacao/vendor/yaml/representer.py",
+      "group": "vendored_pyyaml",
+      "sha256": "22e58ff9c016f6c1ca1274b4802a926bcf78935060e1c813c5a0f021c6d143e6",
+      "source_sha256": "22e58ff9c016f6c1ca1274b4802a926bcf78935060e1c813c5a0f021c6d143e6",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/00 - Central/Automacao/vendor/yaml/resolver.py",
+      "group": "vendored_pyyaml",
+      "sha256": "f4bf9561f9b89961f1503d558385fbae30d12bfed565de9bf76c33abb63620a6",
+      "source_sha256": "f4bf9561f9b89961f1503d558385fbae30d12bfed565de9bf76c33abb63620a6",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/00 - Central/Automacao/vendor/yaml/scanner.py",
+      "group": "vendored_pyyaml",
+      "sha256": "60433788b652690c17710460da5d91e0c753d3318fd85f5e1e42862a71f25906",
+      "source_sha256": "60433788b652690c17710460da5d91e0c753d3318fd85f5e1e42862a71f25906",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/00 - Central/Automacao/vendor/yaml/serializer.py",
+      "group": "vendored_pyyaml",
+      "sha256": "0a1b85826854d35863e31808f0668abfabdf33606e8f06bd8bb7761401e3edc0",
+      "source_sha256": "0a1b85826854d35863e31808f0668abfabdf33606e8f06bd8bb7761401e3edc0",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/00 - Central/Automacao/vendor/yaml/tokens.py",
+      "group": "vendored_pyyaml",
+      "sha256": "953408cd2570f0c83dc2fe39f7e4e388e41eeb05738aa69196a5f6ffcf6ba79e",
+      "source_sha256": "953408cd2570f0c83dc2fe39f7e4e388e41eeb05738aa69196a5f6ffcf6ba79e",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/00 - Central/Automacao/vendor/yaml/__init__.py",
+      "group": "vendored_pyyaml",
+      "sha256": "b19dfcc333d6a75dfd73073901164507252f271b41d3b5f7d85510033a0547a7",
+      "source_sha256": "b19dfcc333d6a75dfd73073901164507252f271b41d3b5f7d85510033a0547a7",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/00 - Central/Automacao/cerebro.ps1",
+      "group": "cerebro_engine",
+      "sha256": "c7dba1746daac561244334610be6a70b53f30a2ebdb0488fba9a4d2c2ccbb289",
+      "source_sha256": "60e306ba50d234ca51f24bb9ed9256cad78effc66176d9de0615bf270e571ad0",
+      "adjustments": [
+        "personal_home_portabilized"
+      ]
+    },
+    {
+      "path": "knowledge-template/00 - Central/Automacao/cerebro.py",
+      "group": "cerebro_engine",
+      "sha256": "deaff5f5462bbce965cb384cef1474ac3f5b7ffd285a59abaea252e82f513d2b",
+      "source_sha256": "deaff5f5462bbce965cb384cef1474ac3f5b7ffd285a59abaea252e82f513d2b",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/00 - Central/Automacao/Guia operacional.md",
+      "group": "cerebro_engine",
+      "sha256": "90e760236639f8318a852e35ee3ead21e31634d12a53221ad83b86f9b121ab4e",
+      "source_sha256": "90e760236639f8318a852e35ee3ead21e31634d12a53221ad83b86f9b121ab4e",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/00 - Central/Automacao/painel.py",
+      "group": "cerebro_engine",
+      "sha256": "65ccb0dbe1d340c6fef17761d9dd3bb25f9a346ce4980041c81f80206180a2f0",
+      "source_sha256": "65ccb0dbe1d340c6fef17761d9dd3bb25f9a346ce4980041c81f80206180a2f0",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/00 - Central/Automacao/PyYAML-LICENSE.txt",
+      "group": "cerebro_engine",
+      "sha256": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4",
+      "source_sha256": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/00 - Central/Automacao/requirements.txt",
+      "group": "cerebro_engine",
+      "sha256": "0969da99a0bc2a1b71ed50584560f4588a37567ac63af3ddbaf3c4617ca5621a",
+      "source_sha256": "0969da99a0bc2a1b71ed50584560f4588a37567ac63af3ddbaf3c4617ca5621a",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/00 - Central/Automacao/test_cerebro.py",
+      "group": "cerebro_engine",
+      "sha256": "e87e4a335465966f23d576e2699a92e9596205fad31ed2a572fe54994871ccfc",
+      "source_sha256": "e87e4a335465966f23d576e2699a92e9596205fad31ed2a572fe54994871ccfc",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/90 - Templates/Acesso Seguro.md",
+      "group": "knowledge_template",
+      "sha256": "7f3dc53dae4b3e29d58e9743f3cc46707397393a61fae0ba4d0054686ebdf5c2",
+      "source_sha256": "7f3dc53dae4b3e29d58e9743f3cc46707397393a61fae0ba4d0054686ebdf5c2",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/90 - Templates/Apontamento.md",
+      "group": "knowledge_template",
+      "sha256": "b53a0c72cd6198e359720e9c4d4b174bb0d2c2ece641e4a01cdc5a4c564df823",
+      "source_sha256": "b53a0c72cd6198e359720e9c4d4b174bb0d2c2ece641e4a01cdc5a4c564df823",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/90 - Templates/Banco de Dados.md",
+      "group": "knowledge_template",
+      "sha256": "a20b691c6eccf34103efd17ddcaceace02d9aa2892da1f38e241490e69058003",
+      "source_sha256": "a20b691c6eccf34103efd17ddcaceace02d9aa2892da1f38e241490e69058003",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/90 - Templates/Captura Rápida.md",
+      "group": "knowledge_template",
+      "sha256": "cb22f795d942845aacc772edcfbe2a678624b161f8316909269f8bc46b9bcfc2",
+      "source_sha256": "cb22f795d942845aacc772edcfbe2a678624b161f8316909269f8bc46b9bcfc2",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/90 - Templates/Compromisso.md",
+      "group": "knowledge_template",
+      "sha256": "833ee379cf3cdc615f888d84824ae8316e98ee6c688f3d754a1d8fe85989b56f",
+      "source_sha256": "833ee379cf3cdc615f888d84824ae8316e98ee6c688f3d754a1d8fe85989b56f",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/90 - Templates/Comunicação.md",
+      "group": "knowledge_template",
+      "sha256": "87e6f0bdda72c338986fd309f3504768782c0bb862f699f44a48ed066b79d0e8",
+      "source_sha256": "87e6f0bdda72c338986fd309f3504768782c0bb862f699f44a48ed066b79d0e8",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/90 - Templates/Contato.md",
+      "group": "knowledge_template",
+      "sha256": "b10165d60956a819cf06b221c9927a75c7ff8f7613154966abe0bca9d27d2f5b",
+      "source_sha256": "b10165d60956a819cf06b221c9927a75c7ff8f7613154966abe0bca9d27d2f5b",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/90 - Templates/Demanda.md",
+      "group": "knowledge_template",
+      "sha256": "6a01b265a4d7881c2f15c6e0807ed73aa619a577e0627f4753404ee07d7a7f38",
+      "source_sha256": "6a01b265a4d7881c2f15c6e0807ed73aa619a577e0627f4753404ee07d7a7f38",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/90 - Templates/Documento.md",
+      "group": "knowledge_template",
+      "sha256": "6939c2347f488cfad31cf00a5b31566ce8e57d4b5677872411ec434ed3f93345",
+      "source_sha256": "6939c2347f488cfad31cf00a5b31566ce8e57d4b5677872411ec434ed3f93345",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/90 - Templates/Empresa.md",
+      "group": "knowledge_template",
+      "sha256": "cbcfc5d172cd0e2563eb9c8b37a10fc526a7d81012c545096805dedddef4bfa5",
+      "source_sha256": "cbcfc5d172cd0e2563eb9c8b37a10fc526a7d81012c545096805dedddef4bfa5",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/90 - Templates/Nota Diária.md",
+      "group": "knowledge_template",
+      "sha256": "7db4d29b6e57f4a24df73afd5e91746862d664c3ffebd61c48e25c10f482cbb0",
+      "source_sha256": "7db4d29b6e57f4a24df73afd5e91746862d664c3ffebd61c48e25c10f482cbb0",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/90 - Templates/Projeto.md",
+      "group": "knowledge_template",
+      "sha256": "b31846216f76533ed618d5b0b0b4ea8a7378b309390ccda3e962a092238d601a",
+      "source_sha256": "b31846216f76533ed618d5b0b0b4ea8a7378b309390ccda3e962a092238d601a",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/90 - Templates/Reunião.md",
+      "group": "knowledge_template",
+      "sha256": "c810d804810360f77a34ca27d714428d5a46e0d252fc883d2c4a51228e3f1f43",
+      "source_sha256": "c810d804810360f77a34ca27d714428d5a46e0d252fc883d2c4a51228e3f1f43",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/90 - Templates/Revisão Semanal.md",
+      "group": "knowledge_template",
+      "sha256": "38afdfdaab309926d8467ce9de4f910ded9c00313b3022bd9f88ea359b871f65",
+      "source_sha256": "38afdfdaab309926d8467ce9de4f910ded9c00313b3022bd9f88ea359b871f65",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/90 - Templates/Sprint.md",
+      "group": "knowledge_template",
+      "sha256": "dba7662eeba2a12d7f68096b9e4281eda70c3dc6a56fc6849297ee9d147ee25d",
+      "source_sha256": "dba7662eeba2a12d7f68096b9e4281eda70c3dc6a56fc6849297ee9d147ee25d",
+      "adjustments": []
+    },
+    {
+      "path": "knowledge-template/90 - Templates/VPN.md",
+      "group": "knowledge_template",
+      "sha256": "ba57dffceffcb02732b4ccd202cf6eb130a6ae6c1ceb9556f4c4a5ed1951ccf9",
+      "source_sha256": "ba57dffceffcb02732b4ccd202cf6eb130a6ae6c1ceb9556f4c4a5ed1951ccf9",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/java/br/com/zaya/engineering/nexo/knowledge/KnowledgeStore.java",
+      "group": "nexo",
+      "sha256": "52e5ca05bd6671f908b7db1189f8b833f41fc2816725f57d82d875648861c9f4",
+      "source_sha256": "52e5ca05bd6671f908b7db1189f8b833f41fc2816725f57d82d875648861c9f4",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/scripts/Restart-NexoCollectorIngress.ps1",
+      "group": "nexo",
+      "sha256": "142452ab3ce0de491e7780df0ebeb6efee0e428e7ca3aa14f36126392c2d3da5",
+      "source_sha256": "142452ab3ce0de491e7780df0ebeb6efee0e428e7ca3aa14f36126392c2d3da5",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/java/br/com/zaya/engineering/nexo/monitoring/IssueAiReview.java",
+      "group": "nexo",
+      "sha256": "307b09954f038251df395c34dc42d6a7a9bb13177443463d0962da349a0d3b9f",
+      "source_sha256": "307b09954f038251df395c34dc42d6a7a9bb13177443463d0962da349a0d3b9f",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/java/br/com/zaya/engineering/nexo/monitoring/IssueAnalysis.java",
+      "group": "nexo",
+      "sha256": "8cecb1a4b4ee47e5b6350f456e730dec6c60c535b8e1d47e2798ee3cc6109895",
+      "source_sha256": "8cecb1a4b4ee47e5b6350f456e730dec6c60c535b8e1d47e2798ee3cc6109895",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/java/br/com/zaya/engineering/nexo/monitoring/MonitorBadRequestMapper.java",
+      "group": "nexo",
+      "sha256": "d65f46e8410e55d0376e4478001caa551cee4c03a95e5411cfd12f9519add0b7",
+      "source_sha256": "d65f46e8410e55d0376e4478001caa551cee4c03a95e5411cfd12f9519add0b7",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/resources/META-INF/resources/issues.js",
+      "group": "nexo",
+      "sha256": "b92fa48d12338fce3804bcec69c4a8034219a7d65de97de87af1f8a614b5d3ad",
+      "source_sha256": "b92fa48d12338fce3804bcec69c4a8034219a7d65de97de87af1f8a614b5d3ad",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/resources/META-INF/resources/nexo-design.css",
+      "group": "nexo",
+      "sha256": "b45cd6d2c311807d2ddd4c5b5bf9de3b05ae25eb6077c03667c677091a92929a",
+      "source_sha256": "b45cd6d2c311807d2ddd4c5b5bf9de3b05ae25eb6077c03667c677091a92929a",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/test/java/br/com/zaya/engineering/nexo/monitoring/IssueAiReviewTest.java",
+      "group": "nexo",
+      "sha256": "87d163f7622e12da4f7008e8dfd8a1ed0fe712201cd0eaf0f02771d7b3388457",
+      "source_sha256": "87d163f7622e12da4f7008e8dfd8a1ed0fe712201cd0eaf0f02771d7b3388457",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/.gitignore",
+      "group": "nexo",
+      "sha256": "deddf34589b924e1447cd96a2df142d1acc7f016991e3a119fe63e8e0cc30ed0",
+      "source_sha256": "deddf34589b924e1447cd96a2df142d1acc7f016991e3a119fe63e8e0cc30ed0",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/README.md",
+      "group": "nexo",
+      "sha256": "41d23f27cf53c2fab0c31994f3e9fef793ca1820a08ab95da2d839878bf2a63e",
+      "source_sha256": "bb30c24d12340a4bcd9922011eea13e79830d349e327adf3f086f61f3fb33f7b",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/config/central.properties.example",
+      "group": "nexo",
+      "sha256": "8315c636ec95ecc367b5fc00d2143893a90a01f4bc35f74776d3479162ec4558",
+      "source_sha256": "8315c636ec95ecc367b5fc00d2143893a90a01f4bc35f74776d3479162ec4558",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/config/identities.example.json",
+      "group": "nexo",
+      "sha256": "e3b9d2268d2e83043fdc418ca160f546a006d08302920eb8819dcb74d26bafed",
+      "source_sha256": "e3b9d2268d2e83043fdc418ca160f546a006d08302920eb8819dcb74d26bafed",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/docs/action-button.md",
+      "group": "nexo",
+      "sha256": "80a48fadb11fb3351a1d9af3dd032131f02585c05ef7cbb4d675663e5e4304b6",
+      "source_sha256": "80a48fadb11fb3351a1d9af3dd032131f02585c05ef7cbb4d675663e5e4304b6",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/docs/ai-activation.md",
+      "group": "nexo",
+      "sha256": "6efeaca697c9cdfa6d9c70cc17af633cc4cb86af9a79c84657e1e19e03022757",
+      "source_sha256": "6efeaca697c9cdfa6d9c70cc17af633cc4cb86af9a79c84657e1e19e03022757",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/docs/ai-review.schema.json",
+      "group": "nexo",
+      "sha256": "3667e392c672fdcb4488ea3e52e8887b1f89430afa07dad1d975a7ddfd44d88d",
+      "source_sha256": "3667e392c672fdcb4488ea3e52e8887b1f89430afa07dad1d975a7ddfd44d88d",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/docs/backlog.md",
+      "group": "nexo",
+      "sha256": "92c695df8dc9604c7d5a1f6bc5bd287d291c009cb6f31a5e51fb9e3b99977a02",
+      "source_sha256": "92c695df8dc9604c7d5a1f6bc5bd287d291c009cb6f31a5e51fb9e3b99977a02",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/docs/examples/ai-review-reference.json",
+      "group": "nexo",
+      "sha256": "b54525807f8d173accc4b18719bb4ea29727f0aa4bd24959d8beb068d170c68d",
+      "source_sha256": "b54525807f8d173accc4b18719bb4ea29727f0aa4bd24959d8beb068d170c68d",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/docs/examples/package-response-simulated.json",
+      "group": "nexo",
+      "sha256": "ce06af18a08bbd6f8b191e268cca3d06d2329ae42f38858198a19449c60593f2",
+      "source_sha256": "ce06af18a08bbd6f8b191e268cca3d06d2329ae42f38858198a19449c60593f2",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/docs/examples/package-simulated.json",
+      "group": "nexo",
+      "sha256": "93e29fd2fbf5c79591b14070a47920fd321e0e2db0b4b99028f0a0cd6af39111",
+      "source_sha256": "93e29fd2fbf5c79591b14070a47920fd321e0e2db0b4b99028f0a0cd6af39111",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/docs/examples/request.json",
+      "group": "nexo",
+      "sha256": "fab6e813e48ae5f769c735c9809c63133838f45ef79a1f33bcadfd2f792d7089",
+      "source_sha256": "fab6e813e48ae5f769c735c9809c63133838f45ef79a1f33bcadfd2f792d7089",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/docs/examples/response-simulated.json",
+      "group": "nexo",
+      "sha256": "ed97e23635062b92b24736f2b637151f55930268018ca8bc2341e77cb5e447aa",
+      "source_sha256": "ed97e23635062b92b24736f2b637151f55930268018ca8bc2341e77cb5e447aa",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/docs/incident-log-excerpts.md",
+      "group": "nexo",
+      "sha256": "9ffcaa450c87f9c59dd979e0430ba7c217c140d93ea0162ce96e5a8ae877fa77",
+      "source_sha256": "9ffcaa450c87f9c59dd979e0430ba7c217c140d93ea0162ce96e5a8ae877fa77",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/docs/local-homologation.md",
+      "group": "nexo",
+      "sha256": "046058a01a9bba19761ff0d6531cfb12831cb3e10bf711682a3367477ca8df49",
+      "source_sha256": "83a56c3a888d715b822f1749ad621eb8c80482db49e7c5ec08bfb2970b2ac722",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/docs/product-stock-collection.md",
+      "group": "nexo",
+      "sha256": "443a0810fd90066c71e9fa9dd51611b49e721a6709893789d947b8b7c316764b",
+      "source_sha256": "443a0810fd90066c71e9fa9dd51611b49e721a6709893789d947b8b7c316764b",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/docs/temporary-homologation.md",
+      "group": "nexo",
+      "sha256": "9f4bb2c933bc335dbf499c28fdf2a0d4bcbf2be08b3b956f1d67f56d263214ba",
+      "source_sha256": "9f4bb2c933bc335dbf499c28fdf2a0d4bcbf2be08b3b956f1d67f56d263214ba",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/docs/validation.md",
+      "group": "nexo",
+      "sha256": "55485d27d93bd54f35c67a30ffdd0e98a42e2e099539c65c7fa16f49e11203cd",
+      "source_sha256": "55485d27d93bd54f35c67a30ffdd0e98a42e2e099539c65c7fa16f49e11203cd",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/docs/zaya/architecture.md",
+      "group": "nexo",
+      "sha256": "36ad17c2c6a198c2643bf205fc74fc526821ba2c28b49de17df29b706b984812",
+      "source_sha256": "36ad17c2c6a198c2643bf205fc74fc526821ba2c28b49de17df29b706b984812",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/docs/zaya/decisions.md",
+      "group": "nexo",
+      "sha256": "f794f61131f44f42c5ee3a229b36bccb6fbaeba1f87bb8c46c6d7e2f4f40a934",
+      "source_sha256": "f794f61131f44f42c5ee3a229b36bccb6fbaeba1f87bb8c46c6d7e2f4f40a934",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/docs/zaya/project-profile.md",
+      "group": "nexo",
+      "sha256": "6e5a47fc6fc787485f8f45ba9bc53dff8eb1b58c4f0168fc3fc0b594967b87ec",
+      "source_sha256": "6e5a47fc6fc787485f8f45ba9bc53dff8eb1b58c4f0168fc3fc0b594967b87ec",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/docs/zero-parameter-installation.md",
+      "group": "nexo",
+      "sha256": "24bd7e91fafa437f6294efaa008d0ce32ed40797054d67e8fbf96fd8080f17fc",
+      "source_sha256": "24bd7e91fafa437f6294efaa008d0ce32ed40797054d67e8fbf96fd8080f17fc",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/CHANGELOG.md",
+      "group": "nexo",
+      "sha256": "06a4940c5cb50937f7027245eb76409d305effcb626cd425fa13caa759c9f985",
+      "source_sha256": "06a4940c5cb50937f7027245eb76409d305effcb626cd425fa13caa759c9f985",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/build.gradle",
+      "group": "nexo",
+      "sha256": "a5c5dfcc25117fa8153d402e2e390fe55ff2be394b30852a7ba80e288b0d97fd",
+      "source_sha256": "a5c5dfcc25117fa8153d402e2e390fe55ff2be394b30852a7ba80e288b0d97fd",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/build.ps1",
+      "group": "nexo",
+      "sha256": "fb7dfdc0555af8f8df0a7807af11f68462bd998cb6962ff72913951fbae332eb",
+      "source_sha256": "fb7dfdc0555af8f8df0a7807af11f68462bd998cb6962ff72913951fbae332eb",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/gradle.properties",
+      "group": "nexo",
+      "sha256": "8d284d31005ee8ecf4c8c31865457c0d1a24397ca5f0b5ef2297ee63f880e127",
+      "source_sha256": "8d284d31005ee8ecf4c8c31865457c0d1a24397ca5f0b5ef2297ee63f880e127",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/gradle/wrapper/gradle-wrapper.jar",
+      "group": "nexo",
+      "sha256": "76805e32c009c0cf0dd5d206bddc9fb22ea42e84db904b764f3047de095493f3",
+      "source_sha256": "76805e32c009c0cf0dd5d206bddc9fb22ea42e84db904b764f3047de095493f3",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/gradle/wrapper/gradle-wrapper.properties",
+      "group": "nexo",
+      "sha256": "fbcee6d5251ce81178c640c99174943c507ea6b9645b3ef84a9c37020043f1c6",
+      "source_sha256": "fbcee6d5251ce81178c640c99174943c507ea6b9645b3ef84a9c37020043f1c6",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/gradlew",
+      "group": "nexo",
+      "sha256": "28d2c82e7f9cca986ee8da10ba939cf9260d682f73936b2b6d2545e35360ce7b",
+      "source_sha256": "28d2c82e7f9cca986ee8da10ba939cf9260d682f73936b2b6d2545e35360ce7b",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/gradlew.bat",
+      "group": "nexo",
+      "sha256": "1d297e00bd21de3ace22b4d7f2de1f9dfa858883d66bbf7c1ccbecccec8f4f3b",
+      "source_sha256": "1d297e00bd21de3ace22b4d7f2de1f9dfa858883d66bbf7c1ccbecccec8f4f3b",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/settings.gradle",
+      "group": "nexo",
+      "sha256": "e9beb782c38d02b29e996986936357fe1fdfd1e28e5398127f38305d5d3ef828",
+      "source_sha256": "e9beb782c38d02b29e996986936357fe1fdfd1e28e5398127f38305d5d3ef828",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/src/main/java/br/com/zaya/engineering/nexobutton/ButtonConfigurationProvider.java",
+      "group": "nexo",
+      "sha256": "ab78c1d867f0335ed49c7d0451061d7f359cef60809430e18f26b966e597a62a",
+      "source_sha256": "ab78c1d867f0335ed49c7d0451061d7f359cef60809430e18f26b966e597a62a",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/src/main/java/br/com/zaya/engineering/nexobutton/IncidentLogCollector.java",
+      "group": "nexo",
+      "sha256": "7573d0804465fa9810c3e01e2f88f17f7e78442d825ccd4e661008a82423c7d1",
+      "source_sha256": "7573d0804465fa9810c3e01e2f88f17f7e78442d825ccd4e661008a82423c7d1",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/src/main/java/br/com/zaya/engineering/nexobutton/LogSignals.java",
+      "group": "nexo",
+      "sha256": "6f7c666a7e96020c80386c82fd440503df225810ff021060878ad7865ec19ac0",
+      "source_sha256": "6f7c666a7e96020c80386c82fd440503df225810ff021060878ad7865ec19ac0",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/src/main/java/br/com/zaya/engineering/nexobutton/MinimalPackage.java",
+      "group": "nexo",
+      "sha256": "41ca98ffdeec23adebac4a3b1515668cb24a27b88c9f272ea74e6c92d131da64",
+      "source_sha256": "41ca98ffdeec23adebac4a3b1515668cb24a27b88c9f272ea74e6c92d131da64",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/src/main/java/br/com/zaya/engineering/nexobutton/NexoButtonClient.java",
+      "group": "nexo",
+      "sha256": "5f0c7314e913e2f832bf9ae2f4294d1e8dd1990b58a0b87676c5dbda1e57a10d",
+      "source_sha256": "5f0c7314e913e2f832bf9ae2f4294d1e8dd1990b58a0b87676c5dbda1e57a10d",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/src/main/java/br/com/zaya/engineering/nexobutton/NoteStockCollector.java",
+      "group": "nexo",
+      "sha256": "a86347d0ca249efa11f1a48574c76181c253140dec2aec2087e4ac20edfaa7fc",
+      "source_sha256": "a86347d0ca249efa11f1a48574c76181c253140dec2aec2087e4ac20edfaa7fc",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/src/main/java/br/com/zaya/engineering/nexobutton/SendIncidentAction.java",
+      "group": "nexo",
+      "sha256": "861891c6c8c17e9869dcfeb51f68539b56cdaa3c0521762f9504e28d1ef125f5",
+      "source_sha256": "861891c6c8c17e9869dcfeb51f68539b56cdaa3c0521762f9504e28d1ef125f5",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/src/main/java/br/com/zaya/engineering/nexobutton/TemporarySessionProvider.java",
+      "group": "nexo",
+      "sha256": "87124fa6254fa715ab809bcfa0ed2008eaa83fe5773d8447f104781596190541",
+      "source_sha256": "87124fa6254fa715ab809bcfa0ed2008eaa83fe5773d8447f104781596190541",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/src/main/java/br/com/zaya/engineering/nexobutton/monitoring/FailureTelemetry.java",
+      "group": "nexo",
+      "sha256": "834fed5255881f5bb229b632b355e67f9c582c842ab7266ff1866a72713dc138",
+      "source_sha256": "834fed5255881f5bb229b632b355e67f9c582c842ab7266ff1866a72713dc138",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/src/main/java/br/com/zaya/engineering/nexobutton/monitoring/HttpFailureSink.java",
+      "group": "nexo",
+      "sha256": "984f5b3fc0e82d025125ef0c3502cea729720e6b0c89e0b50d3efb57c0971315",
+      "source_sha256": "984f5b3fc0e82d025125ef0c3502cea729720e6b0c89e0b50d3efb57c0971315",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/src/main/java/br/com/zaya/engineering/nexobutton/monitoring/IncrementalLogCollector.java",
+      "group": "nexo",
+      "sha256": "238758c7fbc166ae4659d05c97ba64856c183d553bf3d95ae8c08e05e2f94a33",
+      "source_sha256": "238758c7fbc166ae4659d05c97ba64856c183d553bf3d95ae8c08e05e2f94a33",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/src/main/java/br/com/zaya/engineering/nexobutton/monitoring/MonitoringLogFilter.java",
+      "group": "nexo",
+      "sha256": "37ba3453689df1631dad7f2ee97c39347843cc13214c1b8ce5806f8889ea6eb9",
+      "source_sha256": "37ba3453689df1631dad7f2ee97c39347843cc13214c1b8ce5806f8889ea6eb9",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/src/main/java/br/com/zaya/engineering/nexobutton/monitoring/ScheduledLogMonitor.java",
+      "group": "nexo",
+      "sha256": "e51cbdb29698905c1580414d8fb17769996fdb5fe3c46af46c2765988610cb9f",
+      "source_sha256": "e51cbdb29698905c1580414d8fb17769996fdb5fe3c46af46c2765988610cb9f",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/src/main/java/br/com/zaya/engineering/nexobutton/monitoring/TemporaryMonitoringConfiguration.java",
+      "group": "nexo",
+      "sha256": "a2a225d9ca22c7bd9fad76e24744c0a6a59a8589bafe36afb1fa0e9efbb5d7ce",
+      "source_sha256": "a2a225d9ca22c7bd9fad76e24744c0a6a59a8589bafe36afb1fa0e9efbb5d7ce",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/src/main/resources/META-INF/services/br.com.zaya.engineering.nexobutton.monitoring.FailureTelemetry$Sink",
+      "group": "nexo",
+      "sha256": "2bfebebe950f23db263c9b89ef3133e240a4a5b010a3a9d116dd9ec5c6912f24",
+      "source_sha256": "2bfebebe950f23db263c9b89ef3133e240a4a5b010a3a9d116dd9ec5c6912f24",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/src/main/resources/META-INF/services/br.com.zaya.engineering.nexobutton.monitoring.HttpFailureSink$ProtectedConfiguration",
+      "group": "nexo",
+      "sha256": "34a4b225f158015f3edaea55e04dbe2533bcfbfd550e99e7bcf67422c1e4510b",
+      "source_sha256": "34a4b225f158015f3edaea55e04dbe2533bcfbfd550e99e7bcf67422c1e4510b",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/src/test/java/br/com/zaya/engineering/nexobutton/ButtonTransportChecks.java",
+      "group": "nexo",
+      "sha256": "2cccc80da6526d76c76e9d594c6c1735cd7b97dd0ce8b1696909797d220d3a1f",
+      "source_sha256": "2cccc80da6526d76c76e9d594c6c1735cd7b97dd0ce8b1696909797d220d3a1f",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/src/test/java/br/com/zaya/engineering/nexobutton/IncidentLogChecks.java",
+      "group": "nexo",
+      "sha256": "452546d8da3fbe327d4902b9d7d2944702cfd90bcbbb4171067127f48463b684",
+      "source_sha256": "d105363b3f33d195c4adfb2497fc4639725a9f6473ba088b288404fa4632eac9",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/src/test/java/br/com/zaya/engineering/nexobutton/LogSignalChecks.java",
+      "group": "nexo",
+      "sha256": "be530c7abca2050104dadf59bfcc058326f7ad949b242b2492b2b35423940166",
+      "source_sha256": "be530c7abca2050104dadf59bfcc058326f7ad949b242b2492b2b35423940166",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/src/test/java/br/com/zaya/engineering/nexobutton/MonitoringTelemetryChecks.java",
+      "group": "nexo",
+      "sha256": "28937d15bbf28bb4251e7f2e4587475fb697511f943da836d8f48ebc66abb2df",
+      "source_sha256": "28937d15bbf28bb4251e7f2e4587475fb697511f943da836d8f48ebc66abb2df",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/src/test/java/br/com/zaya/engineering/nexobutton/StockCollectorChecks.java",
+      "group": "nexo",
+      "sha256": "669ef612ce4ca2fb8263037777468bda21d1873739f42ad803d0210249ace5f9",
+      "source_sha256": "b10161bf5fdebaab549ee0dbe03baaa2a48d6308ee7d5c5d64978e10c51a0cd2",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/src/test/java/br/com/zaya/engineering/nexobutton/TemporarySessionChecks.java",
+      "group": "nexo",
+      "sha256": "a51b5bafc2191b18ce360141d1768f207b8d130b5ec0fdc897dbc9e19bb78786",
+      "source_sha256": "a51b5bafc2191b18ce360141d1768f207b8d130b5ec0fdc897dbc9e19bb78786",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/integration/sankhya-button/src/test/java/br/com/zaya/engineering/nexobutton/monitoring/ScheduledLogChecks.java",
+      "group": "nexo",
+      "sha256": "e26ff235ff08f9728be14c5c84a91ed6e6a582e5be773f481cf3ef822b0a959c",
+      "source_sha256": "c7c20bd684a9554be0149471d619a773d0bc135f5527c8a1774e1829c6ba4514",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/pom.xml",
+      "group": "nexo",
+      "sha256": "9769742ad98281085cdb94bfef63543de6d7b17f6d9322d55c2c2b6e9c566b5a",
+      "source_sha256": "9769742ad98281085cdb94bfef63543de6d7b17f6d9322d55c2c2b6e9c566b5a",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/scripts/Get-NexoSessionAccess.ps1",
+      "group": "nexo",
+      "sha256": "27edbf88db3475fb71b4cb9ff1777761ea8235efc81334880cbd895fe073371e",
+      "source_sha256": "27edbf88db3475fb71b4cb9ff1777761ea8235efc81334880cbd895fe073371e",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/scripts/Import-Knowledge.ps1",
+      "group": "nexo",
+      "sha256": "0448c1203c38819a0e72851fb8e2c07f95e2f71391b6e4ab3a570cf3a4fe269f",
+      "source_sha256": "0448c1203c38819a0e72851fb8e2c07f95e2f71391b6e4ab3a570cf3a4fe269f",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/scripts/Restart-NexoTemporaryReceiver.ps1",
+      "group": "nexo",
+      "sha256": "2f500b168337f7b663371ad97bb83c506cddbc876534d46c715d376f9047c067",
+      "source_sha256": "2f500b168337f7b663371ad97bb83c506cddbc876534d46c715d376f9047c067",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/scripts/Set-NexoAiEnvironment.ps1",
+      "group": "nexo",
+      "sha256": "d3ca066429c968b8ce20eec493ace2fbfe412149209a8bf415bec0900914f07b",
+      "source_sha256": "d3ca066429c968b8ce20eec493ace2fbfe412149209a8bf415bec0900914f07b",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/scripts/Start-NexoCollectorSession.ps1",
+      "group": "nexo",
+      "sha256": "980146fd5b03d6f305802b281e84290cf2a323fc8b93159b6e5ef39288638d6d",
+      "source_sha256": "980146fd5b03d6f305802b281e84290cf2a323fc8b93159b6e5ef39288638d6d",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/scripts/Start-NexoDesk.ps1",
+      "group": "nexo",
+      "sha256": "df9eaabd1db44f33573c91f167a6b55e48b9174532190dbf59b387fde0827780",
+      "source_sha256": "df9eaabd1db44f33573c91f167a6b55e48b9174532190dbf59b387fde0827780",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/scripts/Start-NexoLocal.ps1",
+      "group": "nexo",
+      "sha256": "9fa0576f3c5f2cdaf5d085e993ef2cf04d05a3853c415aee7264c4c115c644b7",
+      "source_sha256": "9fa0576f3c5f2cdaf5d085e993ef2cf04d05a3853c415aee7264c4c115c644b7",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/scripts/Start-NexoTemporarySession.ps1",
+      "group": "nexo",
+      "sha256": "a3992694dc932ea95e22ff993f434bd3b25d89113123499c6d9a357f7227a915",
+      "source_sha256": "a3992694dc932ea95e22ff993f434bd3b25d89113123499c6d9a357f7227a915",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/scripts/Stop-NexoCollectorSession.ps1",
+      "group": "nexo",
+      "sha256": "ef692e662e9c3068f742cdb9a3c73f1c8ba275f5853411635cb0792fa4b02533",
+      "source_sha256": "ef692e662e9c3068f742cdb9a3c73f1c8ba275f5853411635cb0792fa4b02533",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/scripts/Stop-NexoDesk.ps1",
+      "group": "nexo",
+      "sha256": "21acd79c3f2b4328ca017ee49da15656b5a128f9515770211bdba0b9e472b60f",
+      "source_sha256": "21acd79c3f2b4328ca017ee49da15656b5a128f9515770211bdba0b9e472b60f",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/scripts/Stop-NexoLocal.ps1",
+      "group": "nexo",
+      "sha256": "ccfeb6548e45575909723552d515c0de386a9ff9e450d1c44f7fb75c065f2f53",
+      "source_sha256": "ccfeb6548e45575909723552d515c0de386a9ff9e450d1c44f7fb75c065f2f53",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/scripts/Stop-NexoTemporarySession.ps1",
+      "group": "nexo",
+      "sha256": "674ed131744f735fcef625bec7298d782436b399e0e23b5efd8a7c75ca23775a",
+      "source_sha256": "674ed131744f735fcef625bec7298d782436b399e0e23b5efd8a7c75ca23775a",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/scripts/Test-NexoConnection.ps1",
+      "group": "nexo",
+      "sha256": "3ca97790cbb8b15de182e71d99056d02bb543d5bc77989bda7070324fb3ff306",
+      "source_sha256": "3ca97790cbb8b15de182e71d99056d02bb543d5bc77989bda7070324fb3ff306",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/scripts/Test-NexoSessionStop.ps1",
+      "group": "nexo",
+      "sha256": "c24a03109d09c4b8d1360eea2e8d1d8c8773008d8795e64b3d607af1e402785e",
+      "source_sha256": "c24a03109d09c4b8d1360eea2e8d1d8c8773008d8795e64b3d607af1e402785e",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/java/br/com/zaya/engineering/nexo/diagnosis/Checks.java",
+      "group": "nexo",
+      "sha256": "05c820586fbaed35df6ce9b3444f988bc4a687c13d80273b8f2070879bd2da0d",
+      "source_sha256": "05c820586fbaed35df6ce9b3444f988bc4a687c13d80273b8f2070879bd2da0d",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/java/br/com/zaya/engineering/nexo/diagnosis/Contracts.java",
+      "group": "nexo",
+      "sha256": "70940f9343392ba888dbda5e5bdb887e360a3e2c0f9354e37425412edc53aed5",
+      "source_sha256": "70940f9343392ba888dbda5e5bdb887e360a3e2c0f9354e37425412edc53aed5",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/java/br/com/zaya/engineering/nexo/investigation/AdvisoryReview.java",
+      "group": "nexo",
+      "sha256": "aceeb49d193cc22fe8cc40b7895c487d6c5ee93b4c97e9255a1386197b441c15",
+      "source_sha256": "aceeb49d193cc22fe8cc40b7895c487d6c5ee93b4c97e9255a1386197b441c15",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/java/br/com/zaya/engineering/nexo/investigation/ExplanationModel.java",
+      "group": "nexo",
+      "sha256": "2361f49955c4c77526e6d7e21cfe2e08154649f4b8e113b884f39e6b12b8d421",
+      "source_sha256": "2361f49955c4c77526e6d7e21cfe2e08154649f4b8e113b884f39e6b12b8d421",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/java/br/com/zaya/engineering/nexo/investigation/InvestigationResource.java",
+      "group": "nexo",
+      "sha256": "9bb3552ddf5385be13616b47ba7b60821237c4f69cc1b8194d8042ac3620ab48",
+      "source_sha256": "9bb3552ddf5385be13616b47ba7b60821237c4f69cc1b8194d8042ac3620ab48",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/java/br/com/zaya/engineering/nexo/investigation/InvestigationService.java",
+      "group": "nexo",
+      "sha256": "6e2eafacc624be24741afc17ee34c88565f278a6442ba5760fb8a96a3a4cdadb",
+      "source_sha256": "6e2eafacc624be24741afc17ee34c88565f278a6442ba5760fb8a96a3a4cdadb",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/java/br/com/zaya/engineering/nexo/investigation/LogExcerptFilter.java",
+      "group": "nexo",
+      "sha256": "593aeb567459cc85f5ff998b2538a51f441379881d3bfe4e9d49f18d219ef368",
+      "source_sha256": "593aeb567459cc85f5ff998b2538a51f441379881d3bfe4e9d49f18d219ef368",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/java/br/com/zaya/engineering/nexo/investigation/ModelEvidenceSummary.java",
+      "group": "nexo",
+      "sha256": "79f7207e5c91775dc6ce059f2405da2797649d47d026d4bc96f696eb609792c3",
+      "source_sha256": "79f7207e5c91775dc6ce059f2405da2797649d47d026d4bc96f696eb609792c3",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/java/br/com/zaya/engineering/nexo/investigation/OperationalAnalysis.java",
+      "group": "nexo",
+      "sha256": "ca6dd708c19f6a9245ae0ac968367f63fcd1a588c1d2b5616ada0c998dc6c90e",
+      "source_sha256": "ca6dd708c19f6a9245ae0ac968367f63fcd1a588c1d2b5616ada0c998dc6c90e",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/java/br/com/zaya/engineering/nexo/investigation/PackageIntake.java",
+      "group": "nexo",
+      "sha256": "f599cb8644ef68ea24b622f82f4c186e2d2b37b1886087df07f99c129fcd6438",
+      "source_sha256": "f599cb8644ef68ea24b622f82f4c186e2d2b37b1886087df07f99c129fcd6438",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/java/br/com/zaya/engineering/nexo/investigation/ScopeRegistry.java",
+      "group": "nexo",
+      "sha256": "912abe8510a4694e8c104ebee4b278a3ff6ddca7ca2a4466456d44e6d8683a6b",
+      "source_sha256": "912abe8510a4694e8c104ebee4b278a3ff6ddca7ca2a4466456d44e6d8683a6b",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/java/br/com/zaya/engineering/nexo/monitoring/CollectorIngress.java",
+      "group": "nexo",
+      "sha256": "02a7b56e3431842f5f3e8dce5809f0c6099170558a43c5defba778b68e93d1cd",
+      "source_sha256": "02a7b56e3431842f5f3e8dce5809f0c6099170558a43c5defba778b68e93d1cd",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/java/br/com/zaya/engineering/nexo/monitoring/MonitorContracts.java",
+      "group": "nexo",
+      "sha256": "4a17d7d8bd0ca0733cef55aa63292aece49ce8179bbc3111599ac5e8aa6fd9f7",
+      "source_sha256": "4a17d7d8bd0ca0733cef55aa63292aece49ce8179bbc3111599ac5e8aa6fd9f7",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/java/br/com/zaya/engineering/nexo/monitoring/MonitorResource.java",
+      "group": "nexo",
+      "sha256": "46286e1a9c743e448464692dc7dedd99b32305ebca3d6583ff7e8754b80b71eb",
+      "source_sha256": "46286e1a9c743e448464692dc7dedd99b32305ebca3d6583ff7e8754b80b71eb",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/java/br/com/zaya/engineering/nexo/monitoring/MonitorService.java",
+      "group": "nexo",
+      "sha256": "d1a1a8ca127680283883140c3bbb90fa27828d90da288adeda44803b905079ca",
+      "source_sha256": "d1a1a8ca127680283883140c3bbb90fa27828d90da288adeda44803b905079ca",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/java/br/com/zaya/engineering/nexo/sankhya/FixtureGateway.java",
+      "group": "nexo",
+      "sha256": "83478bc833f3422a1ad7c677d13ab87c619379dfc770f633ec3f88145eb3a5df",
+      "source_sha256": "83478bc833f3422a1ad7c677d13ab87c619379dfc770f633ec3f88145eb3a5df",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/java/br/com/zaya/engineering/nexo/sankhya/SankhyaGateway.java",
+      "group": "nexo",
+      "sha256": "0f34903377a378b685c754de402112640587db0c49c3cde8615df3d5c63ca2f0",
+      "source_sha256": "0f34903377a378b685c754de402112640587db0c49c3cde8615df3d5c63ca2f0",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/java/br/com/zaya/engineering/nexo/tickets/TicketDraft.java",
+      "group": "nexo",
+      "sha256": "22cf4ee1ce6fcf28a6e93432b8c962a6fb52e9ee94b07ea8ab0279813e283ed0",
+      "source_sha256": "22cf4ee1ce6fcf28a6e93432b8c962a6fb52e9ee94b07ea8ab0279813e283ed0",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/resources/META-INF/resources/issues.html",
+      "group": "nexo",
+      "sha256": "e277dc046bbac4151a286a109dd05addc5d09fa52ad8da57558a0eb1b0b4b808",
+      "source_sha256": "e277dc046bbac4151a286a109dd05addc5d09fa52ad8da57558a0eb1b0b4b808",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/resources/META-INF/resources/nexo.html",
+      "group": "nexo",
+      "sha256": "57ee08644d66f80ed1dd6ef68c740538bd3136ee8a6105d71b49be7b81d09944",
+      "source_sha256": "57ee08644d66f80ed1dd6ef68c740538bd3136ee8a6105d71b49be7b81d09944",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/main/resources/application.properties",
+      "group": "nexo",
+      "sha256": "796b7e669db924a8f88069563011b70f9a14d981793d56e3150e276820a6c2f1",
+      "source_sha256": "796b7e669db924a8f88069563011b70f9a14d981793d56e3150e276820a6c2f1",
+      "adjustments": []
+    },
+    {
+      "path": "projects/nexo-ai/src/test/java/br/com/zaya/engineering/nexo/AdvisoryReviewTest.java",
+      "group": "nexo",
+      "sha256": "ef23c268d1a5fa194f073cd1e728eadcefcda3eac80f2d694f259f7e6fc0840d",
+      "source_sha256": "ef23c268d1a5fa194f073cd1e728eadcefcda3eac80f2d694f259f7e6fc0840d",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/src/test/java/br/com/zaya/engineering/nexo/ButtonTransportTest.java",
+      "group": "nexo",
+      "sha256": "32e7ea8472b066d52240bee10881327f9d1d046cbb470115287de290affbf954",
+      "source_sha256": "32e7ea8472b066d52240bee10881327f9d1d046cbb470115287de290affbf954",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/src/test/java/br/com/zaya/engineering/nexo/CollectorIngressTest.java",
+      "group": "nexo",
+      "sha256": "2e1c2e4daded77289adb51fdbf14a6b4d1194d00b20dc64b4111772c5a8f813f",
+      "source_sha256": "2e1c2e4daded77289adb51fdbf14a6b4d1194d00b20dc64b4111772c5a8f813f",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/src/test/java/br/com/zaya/engineering/nexo/InvestigationTest.java",
+      "group": "nexo",
+      "sha256": "2969654236fbc5008fd150031c1c7c3d2f4436d06ffacbc07a5164eaf7e4c8d5",
+      "source_sha256": "2969654236fbc5008fd150031c1c7c3d2f4436d06ffacbc07a5164eaf7e4c8d5",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/src/test/java/br/com/zaya/engineering/nexo/MonitoringTest.java",
+      "group": "nexo",
+      "sha256": "0d11b0c759d7b93c66aad35b60d1f763a05fa9bc3f030eebea75f95d21a3f14a",
+      "source_sha256": "e26b505e918aa2e23f05feb1556a187bbc433920879bfc8807aee34a0db543c7",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/src/test/java/br/com/zaya/engineering/nexo/OperationalAnalysisTest.java",
+      "group": "nexo",
+      "sha256": "762533394902f82158896d805a4e6a62ae20e1a4a07e8ef0aafdab2f3e2fe4ac",
+      "source_sha256": "762533394902f82158896d805a4e6a62ae20e1a4a07e8ef0aafdab2f3e2fe4ac",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/src/test/java/br/com/zaya/engineering/nexo/PackageIntakeTest.java",
+      "group": "nexo",
+      "sha256": "94d78c24f91146477d9bd8ba4f48249b725b1e2a9c179c01199fc3d57fab69fc",
+      "source_sha256": "6319952c589372e26c7403fb3a918b18d225195c0ee6c1d1dd96c570599fdc1f",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/src/test/java/br/com/zaya/engineering/nexo/investigation/AiIntegrationTest.java",
+      "group": "nexo",
+      "sha256": "d3352f0b98c7e6575e9a4c2ece911ddf6834c979ade876042b1c556a73265c3b",
+      "source_sha256": "d3352f0b98c7e6575e9a4c2ece911ddf6834c979ade876042b1c556a73265c3b",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    },
+    {
+      "path": "projects/nexo-ai/src/test/resources/reviewed-knowledge.json",
+      "group": "nexo",
+      "sha256": "b02129ca354b3d8d3f294b19606ba3e0959134c21a8dfa62034a3c1909d546db",
+      "source_sha256": "b02129ca354b3d8d3f294b19606ba3e0959134c21a8dfa62034a3c1909d546db",
+      "adjustments": [
+        "example_identifiers_anonymized"
+      ]
+    }
+  ]
+}
